@@ -1,0 +1,1 @@
+{"baseline":[{"case":"INC1","tool":"case_evidence","ref":"KB1"}],"candidate":[{"case":"INC1","tool":"case_evidence","ref":"KB1"},{"case":"INC2","tool":"write_case","ref":"KB2"}]}

@@ -1,0 +1,6 @@
+{
+  "scope": "x_snc_lp_gate",
+  "scopeId": "6ac52fa4d40443aebbc1f26ecd7dcb7d",
+  "name": "Agent Release Gate",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
