@@ -49,6 +49,10 @@ declare global {
                         table: 'sys_module'
                         id: '142cad5719fc4aada17b6c31f721e0e2'
                     }
+                    'page-access': {
+                        table: 'sys_security_acl'
+                        id: '215db05e89314f978031c0ea6b54ff0e'
+                    }
                     src_server_dispatch_server_js: {
                         table: 'sys_module'
                         id: '05f6ada720a641edb729780c642f360a'
@@ -64,6 +68,19 @@ declare global {
                         id: '0bcf9129310d48ecae9342ad18b774d0'
                         key: {
                             name: 'x_snc_lp_gate/main.js.map'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '228af04afad74f2783e03bd97609ec33'
+                        key: {
+                            sys_security_acl: '215db05e89314f978031c0ea6b54ff0e'
+                            sys_user_role: {
+                                id: '59f617a757e14c1bb53a4f3c53244bd8'
+                                key: {
+                                    name: 'x_snc_lp_gate.requester'
+                                }
+                            }
                         }
                     },
                     {
@@ -133,6 +150,13 @@ declare global {
                         }
                     },
                     {
+                        table: 'sn_glider_source_artifact'
+                        id: '80f20c84d7aa4f6da01f9cdf2b5ff8c1'
+                        key: {
+                            name: 'x_snc_lp_gate_workbench.do - BYOUI Files'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '85ce7faa70434e83aa51089700ae0bcc'
                         key: {
@@ -191,10 +215,50 @@ declare global {
                         }
                     },
                     {
+                        table: 'sn_glider_source_artifact_m2m'
+                        id: 'c0a5450134c844559ba6e40f60f9093c'
+                        key: {
+                            application_file: '7267c768e41b416f8824ff82f05162f0'
+                            source_artifact: '80f20c84d7aa4f6da01f9cdf2b5ff8c1'
+                        }
+                    },
+                    {
+                        table: 'sn_glider_source_artifact_m2m'
+                        id: 'c70b585931e64ca3b9d5f3e5a14abcab'
+                        key: {
+                            application_file: '0bcf9129310d48ecae9342ad18b774d0'
+                            source_artifact: '80f20c84d7aa4f6da01f9cdf2b5ff8c1'
+                        }
+                    },
+                    {
                         table: 'sys_ux_lib_asset'
                         id: 'cd8fcff4123245ffbf95459ffa2f3621'
                         key: {
                             name: 'x_snc_lp_gate/vendor-react-dom--37d902c4'
+                        }
+                    },
+                    {
+                        table: 'sn_glider_source_artifact_m2m'
+                        id: 'ce503387d94e4ddd85b15b6361e4158c'
+                        key: {
+                            application_file: 'cd8fcff4123245ffbf95459ffa2f3621'
+                            source_artifact: '80f20c84d7aa4f6da01f9cdf2b5ff8c1'
+                        }
+                    },
+                    {
+                        table: 'sn_glider_source_artifact_m2m'
+                        id: 'cf0f7d8840534a9e810241464c8809e5'
+                        key: {
+                            application_file: '337088bc31574224a45acf6244aa2eb7'
+                            source_artifact: '80f20c84d7aa4f6da01f9cdf2b5ff8c1'
+                        }
+                    },
+                    {
+                        table: 'sn_glider_source_artifact_m2m'
+                        id: 'cf55be2b14974e2c8eb41e1f2f7bcd17'
+                        key: {
+                            application_file: 'b2db119349df4cbeab4e8d6186560f76'
+                            source_artifact: '80f20c84d7aa4f6da01f9cdf2b5ff8c1'
                         }
                     },
                     {
