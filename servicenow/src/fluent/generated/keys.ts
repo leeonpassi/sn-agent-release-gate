@@ -5,6 +5,10 @@ declare global {
         namespace Internal {
             interface Keys extends KeysRegistry {
                 explicit: {
+                    '275e9d0676dd4f6fbc05266232e9fee9': {
+                        table: 'sys_script_include'
+                        id: '275e9d0676dd4f6fbc05266232e9fee9'
+                    }
                     assistant: {
                         table: 'sn_aia_agent'
                         id: '7b01f572de41466c834da1f165e17247'
@@ -52,6 +56,10 @@ declare global {
                     list: {
                         table: 'sys_app_module'
                         id: '10dc6c44102b42969d32d873418bc62d'
+                    }
+                    lookup: {
+                        table: 'sys_ws_operation'
+                        id: '40e98b73a847432fb35b767692a7ac56'
                     }
                     menu: {
                         table: 'sys_app_application'
@@ -117,6 +125,10 @@ declare global {
                         table: 'sys_module'
                         id: 'e71f384d57d04d72af3f5e2ef0b7aafd'
                     }
+                    src_server_DecisionLookup_server_js: {
+                        table: 'sys_module'
+                        id: '60e1e37ce4b84546ad95db2cb2055978'
+                    }
                     src_server_dispatch_server_js: {
                         table: 'sys_module'
                         id: '05f6ada720a641edb729780c642f360a'
@@ -124,6 +136,10 @@ declare global {
                     src_server_engine_server_js: {
                         table: 'sys_module'
                         id: 'b585d49651ae479fa9c38c3e15e658fd'
+                    }
+                    src_server_lookup_server_js: {
+                        table: 'sys_module'
+                        id: '9d359588627c4ddb95eb0f666ac0189a'
                     }
                     src_server_mcp_server_js: {
                         table: 'sys_module'

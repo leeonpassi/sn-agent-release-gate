@@ -1,7 +1,7 @@
 {
   "name": "sn-agent-release-gate",
-  "version": "0.1.2",
-  "description": "Editorial Replay",
+  "version": "0.2.1",
+  "description": "Agent Release Gate",
   "license": "UNLICENSED",
   "imports": {
     "#now:*": "./@types/servicenow/fluent/*/index.js"
