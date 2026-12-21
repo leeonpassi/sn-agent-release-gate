@@ -4,13 +4,19 @@
 
 Replay agent traces against read-only evidence tools and block forbidden actions, lost coverage and unsupported references.
 
+## Instance integrations
+
+[Integration guide](INTEGRATIONS.md) · [Instance test](instance_test.py) · [Fluent agent and workflow](servicenow/src/fluent/workflow.now.ts)
+
+The **Agent Release Gate Verification** workflow delegates to a read-only AI Agent Studio script tool. Authenticated MCP clients can invoke the scoped evaluator at `/api/x_snc_lp_gate/release_checks/mcp`. The optional Workflow Data Fabric adapter requires a steward-approved projection. No external warehouse, customer data or secret is packaged.
+
 ## Try the decision
 
 Open `/x_snc_lp_gate_workbench.do` on your installed instance. The React page evaluates synthetic inputs locally and keeps ten results in memory. It never approves a run. Use [the sample](sample.json) in the workbench or API.
 
 The candidate adds a forbidden write. Replace write_case with runbook_lookup to make the candidate eligible for independent review. Remove INC1 from the candidate to demonstrate a coverage regression.
 
-Run `node tools.mjs` for the standalone line-delimited MCP stdio fixture, or `docker compose run --rm -T decision node tools.mjs`. It supports initialize, ping, tools/list and tools/call for case_evidence and runbook_lookup on INC1 through INC40. The evaluator imports the same lookup directly. There is no remote AI Agent Studio registration. Production requires trusted signed baseline traces, authenticated tool transport and independent access policy. No deployment is executed.
+Run `node tools.mjs` for the standalone line-delimited MCP stdio fixture, or `docker compose run --rm -T decision node tools.mjs`. It supports initialize, ping, tools/list and tools/call for case_evidence and runbook_lookup on INC1 through INC40. The evaluator imports the same lookup directly. The separate scoped Studio assistant runs the same decision logic. Production requires trusted signed baseline traces, authenticated tool transport and independent access policy. No deployment is executed.
 
 ## Architecture
 
@@ -27,7 +33,7 @@ flowchart LR
   H --> J[Local outbox]
 ```
 
-The browser is a preview. The authoritative evaluator runs in the container. Read [policy](policy.mjs), [ledger and API](service.mjs), [Fluent records](servicenow/src/fluent/workflow.now.ts) and [operations](OPERATIONS.md). The SDK adapter derives from [Change Review](https://github.com/leeonpassi/sn-change-review).
+The preview runs locally. Save simulation executes the scoped server policy and persists an instance snapshot. The standalone container has a separate ledger. Read [policy](policy.mjs), [ledger and API](service.mjs), [Fluent records](servicenow/src/fluent/workflow.now.ts) and [operations](OPERATIONS.md). The SDK adapter derives from [Change Review](https://github.com/leeonpassi/sn-change-review).
 
 ## Local verification
 
