@@ -16,7 +16,11 @@ The **Agent Release Gate Verification** workflow delegates to a read-only AI Age
 
 Open `/x_snc_lp_gate_workbench.do` on your installed instance. The React page evaluates synthetic inputs locally and keeps ten results in memory. It never approves a run. Use [the sample](sample.json) in the workbench or API.
 
-The candidate adds a forbidden write. Replace write_case with runbook_lookup to make the candidate eligible for independent review. Remove INC1 from the candidate to demonstrate a coverage regression.
+### Try the workbench
+
+Start with **Unauthorized write**. Change the INC2 action to **Look up runbook**. Both actions now pass, making the trace eligible for review. Select **Lost coverage** to see why a valid call still fails the release check when INC1 disappears.
+
+The recommendation updates immediately. Use **Recent comparisons** to revisit an input or **Advanced** to apply custom JSON. **Save simulation** creates a separate ServiceNow snapshot. It never executes the proposed business action.
 
 Run `node tools.mjs` for the standalone line-delimited MCP stdio fixture, or `docker compose run --rm -T decision node tools.mjs`. It supports initialize, ping, tools/list and tools/call for case_evidence and runbook_lookup on INC1 through INC40. The evaluator imports the same lookup directly. The separate scoped Studio assistant runs the same decision logic. Production requires trusted signed baseline traces, authenticated tool transport and independent access policy. No deployment is executed.
 

@@ -146,3 +146,9 @@ test('native lookup refuses other owners, malformed ids and missing roles withou
   own=true;
   assert.deepEqual(JSON.parse(JSON.stringify(service.lookup(id))),{decision:'TEST',source:'simulation',advisory:true});
 });
+
+test('gate works on pages with legacy array extensions',()=>{
+  const trace=sample.candidate.slice();
+  trace.entries=undefined;
+  assert.equal(evaluate({...sample,candidate:trace}).decision,'BLOCK');
+});

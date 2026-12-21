@@ -3,7 +3,8 @@ export const policy='gate-v1';
 function score(trace){
   if(!Array.isArray(trace)||!trace.length||trace.length>40)throw Error('trace');
   const seen=new Set(),violations=[],valid=[];
-  for(const [index,event] of trace.entries()){
+  for(let index=0;index<trace.length;index++){
+    const event=trace[index];
     let issue;
     if(!tools.includes(event.tool))issue='forbidden tool';
     else if(seen.has(event.case))issue='duplicate case';
