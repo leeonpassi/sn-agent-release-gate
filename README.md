@@ -1,3 +1,13 @@
+# Agent Release Gate Live
+
+Check observed tool use and evidence before recording a release recommendation.
+
+**[Download ServiceNow update set](https://github.com/leeonpassi/sn-agent-release-gate/releases/download/live-v1.0.0/x_snc_wf_gate.xml)** · [Installation and workflow guide](live/README.md) · [Source](live/)
+
+Import the XML in a development instance, preview and commit, then open **Agent Release Gate → Live workspace**. The scoped app runs on ServiceNow and saves review outcomes. The earlier project below is separate and is not required for this release.
+
+---
+
 # Agent Release Gate
 
 [![Verify](https://github.com/leeonpassi/sn-agent-release-gate/actions/workflows/check.yml/badge.svg)](https://github.com/leeonpassi/sn-agent-release-gate/actions/workflows/check.yml)
